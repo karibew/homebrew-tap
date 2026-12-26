@@ -1,13 +1,13 @@
 class Crewkit < Formula
   desc "Observability and governance for AI-assisted engineering teams"
   homepage "https://crewkit.io"
-  version "0.9.56"
+  version "0.9.57"
   license :cannot_represent
 
   on_macos do
     if Hardware::CPU.arm?
-      url "https://github.com/karibew/crewkit-cli/releases/download/v0.9.56/crewkit-v0.9.56-aarch64-apple-darwin.tar.gz"
-      sha256 "5fe84d587e74a6616b3cfa033c87cd19f1cfd7dd22cf4214e885203ab2748c34"
+      url "https://github.com/karibew/crewkit-cli/releases/download/v0.9.57/crewkit-v0.9.57-aarch64-apple-darwin.tar.gz"
+      sha256 "e1d7d14106579de2ab357b8b3c86029cb370f97dea055e429ce797c90edd0a4a"
 
       def install
         bin.install "crewkit"
@@ -21,8 +21,8 @@ class Crewkit < Formula
 
   on_linux do
     if Hardware::CPU.intel? and Hardware::CPU.is_64_bit?
-      url "https://github.com/karibew/crewkit-cli/releases/download/v0.9.56/crewkit-v0.9.56-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "f89651eacdb6bba33d0f83ca30f66508ee14e77a6a8f7604c775c3adcc477999"
+      url "https://github.com/karibew/crewkit-cli/releases/download/v0.9.57/crewkit-v0.9.57-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "02b3b6cbccb5dfac6a8cd22da23f2b12c293950771a88d91b2fe60ed2b3a1c81"
 
       def install
         bin.install "crewkit"
